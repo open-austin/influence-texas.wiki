@@ -19,3 +19,30 @@ the voting record of any member of the house for any session of the legislature 
 requests information about that member ’s personal voting record or when the information is for the 
 
 journal or other official records.
+
+House - Housekeeping Resolution – Voting Records
+
+84th 
+
+[http://www.legis.state.tx.us/tlodocs/84R/billtext/pdf/HR00003F.pdf#navpanes=0](http://www.legis.state.tx.us/tlodocs/84R/billtext/pdf/HR00003F.pdf#navpanes=0)
+
+SECTIONA4.12.AAVOTING RECORDS. An employee may not compile or release any information concerning the voting record of any member of the house for any session of the legislature except when a member requests information about that member ’s personal voting record or when the information is for the journal or other official records.
+
+83rd	
+
+[http://www.legis.state.tx.us/tlodocs/83R/billtext/pdf/HR00003F.pdf#navpanes=0](http://www.legis.state.tx.us/tlodocs/83R/billtext/pdf/HR00003F.pdf#navpanes=0)
+
+SECTIONA4.12.AAVOTING RECORDS. An employee may not compile or release any information concerning the voting record of any member of the house for any session of the legislature except when a member requests information about that member ’s personal voting record or when the information is for the journal or other official records.
+
+82nd	
+
+[http://www.legis.state.tx.us/tlodocs/82R/billtext/pdf/HR00003F.pdf#navpanes=0](http://www.legis.state.tx.us/tlodocs/82R/billtext/pdf/HR00003F.pdf#navpanes=0)
+
+SECTIONA4.12.AAVOTING RECORDS. An employee may not compile or release any information concerning the voting record of any member of the house for any session of the legislature except when a member requests information about that member ’s personal voting record or when the information is for the journal or other official records.
+
+Senate – Senate Caucus Report – SR 1
+I don’t see it here:
+83R Senate SR 1
+[http://www.legis.state.tx.us/tlodocs/83R/billtext/pdf/SR00001F.pdf#navpanes=0](http://www.legis.state.tx.us/tlodocs/83R/billtext/pdf/SR00001F.pdf#navpanes=0)
+
+
