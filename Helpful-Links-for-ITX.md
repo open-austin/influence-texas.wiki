@@ -14,13 +14,14 @@ Please add/edit/comment anything.
 * * [District Profiles](http://www.tlc.texas.gov/district_profiles)
 * [Comptroller](https://comptroller.texas.gov/transparency/)
 ## Examples
-* [OpenStates](https://openstates.org/tx/)
-* [Countable](https://www.countable.us/)
 * The Congress App
+* [Countable](https://www.countable.us/)
 * [IssueVoter](https://issuevoter.org/)
+* [MapLight](https://maplight.org/data/)
+* [OpenStates](https://openstates.org/tx/)
 * [PopVox](https://www.popvox.com/us/states/TX)
-* [TransparencyTexas](www.transparencytexas.org)
 * [StateScape](www.statescape.com/services/issue-areas.aspx)
+* [TransparencyTexas](www.transparencytexas.org)
 ## Infographic
 Possible sources of info for visual stories to engage users
 * [Senate Districts](http://www.tlc.texas.gov/senate_graphics?district=14)
