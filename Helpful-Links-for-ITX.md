@@ -35,7 +35,10 @@ Possible sources of info for visual stories to engage users
 FAQ examples...
 ## Glossaries
 Sources for standardizing key terms 
-* [TLC](http://www.tlc.texas.gov/docs/legref/Glossary.pdf) 
+* [TLC](http://www.tlc.texas.gov/docs/legref/Glossary.pdf)
+* SPAC - specific purpose; bond issue or candidate only
+* GPAC - can change candidates based on a policy change 
+* MPAC - a GPAC that files monthly instead of semiannually (usually labor groups or groups receiving monthly, recurring, small donations)
 
 
 
